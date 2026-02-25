@@ -4,7 +4,7 @@ Sistema bancário simulado desenvolvido em **C** como projeto acadêmico da **Un
 
 ---
 
-## 📋 Sobre o Projeto
+## Sobre o Projeto
 
 O **Banco UFG** é uma aplicação de console que simula operações bancárias básicas. O usuário cria uma conta com nome, usuário e senha, e após a autenticação, tem acesso a um menu principal com diversas funcionalidades financeiras.
 
@@ -12,25 +12,25 @@ O projeto foi desenvolvido com foco no aprendizado de conceitos fundamentais da 
 
 ---
 
-## 🚀 Funcionalidades
+## Funcionalidades
 
-### 🔐 Autenticação
+### Autenticação
 - Criação de usuário com nome completo, nome de usuário e senha
 - Login com validação de credenciais usando `strcmp`
 - Número de conta gerado aleatoriamente
 
-### 💰 Depósito
+### Depósito
 - Depósito com validação de número da conta
 - Limite máximo de R$ 1.000,00 por depósito
 - Geração de código de verificação aleatório
 - Impressão de comprovante de depósito
 
-### 💸 Saque
+### Saque
 - Saque com validação de saldo disponível
 - Verificação de valores positivos
 - Impressão de comprovante de saque com código de verificação
 
-### 📈 Investimentos
+### Investimentos
 O módulo de investimentos oferece três modalidades:
 
 1. **Investimento com Prazo** — Calcula o rendimento com base em período, montante inicial, aporte mensal, taxa de juros e inflação. Exibe o valor nominal e o valor real ajustado pela inflação.
@@ -39,7 +39,7 @@ O módulo de investimentos oferece três modalidades:
 
 3. **Investimento Genérico** — Projeção de longo prazo (até 100 anos) do saldo atual considerando uma taxa fixa de 8% ao ano.
 
-### 💱 Conversor de Moedas
+### Conversor de Moedas
 Casa de câmbio com suporte para **compra** e **venda** de 7 moedas:
 
 | Moeda | Código | Cotação (R$) |
@@ -54,7 +54,7 @@ Casa de câmbio com suporte para **compra** e **venda** de 7 moedas:
 
 ---
 
-## 🛠️ Tecnologias e Bibliotecas
+## Tecnologias e Bibliotecas
 
 - **Linguagem:** C
 - **Bibliotecas utilizadas:**
@@ -65,7 +65,7 @@ Casa de câmbio com suporte para **compra** e **venda** de 7 moedas:
 
 ---
 
-## 📦 Como Compilar e Executar
+## Como Compilar e Executar
 
 ### Pré-requisitos
 - Compilador GCC instalado
@@ -83,7 +83,7 @@ gcc main.c -o banco -lm
 
 ---
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 Banco-UFG/
@@ -93,7 +93,7 @@ Banco-UFG/
 
 ---
 
-## 🎓 Contexto Acadêmico
+## Contexto Acadêmico
 
 Este projeto foi desenvolvido como parte dos estudos em **Ciência da Computação** na **Universidade Federal de Goiás (UFG)**, abordando conceitos de:
 
@@ -107,10 +107,6 @@ Este projeto foi desenvolvido como parte dos estudos em **Ciência da Computaç�
 
 ---
 
-## 📄 Licença
+## Licença
 
 Este projeto é de uso acadêmico e educacional.
-
----
-
-> Desenvolvido com 💙 na UFG — Goiânia, Brasil
